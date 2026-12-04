@@ -1,4 +1,3 @@
-
 module "jenkins_ec2" {
   source        = "git::https://github.com/Darshanbc/devops-workshop-terraform-modules.git//ec2?ref=ec2-module&depth=1"
   ami_id        = var.ami_id
