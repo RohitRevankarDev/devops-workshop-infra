@@ -43,3 +43,8 @@ variable "instance_name" {
   type        = string
   default     = "workshop-jenkins"
 }
+variable "root_volume_size" {
+  description = "size of the root EBS volume in GB."
+  type = number
+  default = 50  
+}
